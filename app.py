@@ -17,9 +17,7 @@ if 'usuario_activo' not in st.session_state:
     st.session_state['usuario_activo'] = ""
 
 CREDENTIALS = {
-    "Eduardo Barrera": "Barrera1234",
-    "Ivonne Ascencio": "Ascencio123.",
-    "Luis Adrian" : "Luis1234."
+    "Eduardo Barrera": "Barrera123456789."
 }
 
 def check_login(user, password):
